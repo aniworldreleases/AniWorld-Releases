@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-labelledby="title description">
+  <title id="title">AniWorld – deine persönliche Mediathek für Android</title>
+  <desc id="description">Illustratives App-Mockup mit Anime-Entdecken, persönlicher Merkliste und übersichtlichen Sammlungen.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17132a"/>
+      <stop offset=".56" stop-color="#101722"/>
+      <stop offset="1" stop-color="#103039"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c5a5ff"/>
+      <stop offset="1" stop-color="#8468f5"/>
+    </linearGradient>
+    <linearGradient id="cover1" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b887d7"/><stop offset=".53" stop-color="#51477f"/><stop offset="1" stop-color="#202b46"/>
+    </linearGradient>
+    <linearGradient id="cover2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#84bdc4"/><stop offset=".55" stop-color="#42657a"/><stop offset="1" stop-color="#1c2d43"/>
+    </linearGradient>
+    <linearGradient id="cover3" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e4a77b"/><stop offset=".5" stop-color="#795476"/><stop offset="1" stop-color="#302b4d"/>
+    </linearGradient>
+    <linearGradient id="cover4" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#94b67e"/><stop offset=".5" stop-color="#496879"/><stop offset="1" stop-color="#202d4b"/>
+    </linearGradient>
+    <filter id="shadow" x="-.3" y="-.2" width="1.6" height="1.6">
+      <feDropShadow dx="0" dy="16" stdDeviation="17" flood-color="#000" flood-opacity=".42"/>
+    </filter>
+    <clipPath id="deviceScreen"><rect x="735" y="86" width="385" height="426" rx="26"/></clipPath>
+  </defs>
+  <rect width="1200" height="580" rx="24" fill="url(#background)"/>
+  <circle cx="1105" cy="24" r="220" fill="#9e7bff" opacity=".09"/>
+  <circle cx="1020" cy="590" r="250" fill="#36b8a5" opacity=".08"/>
+  <path d="M0 495c230-110 355 95 570 3s390-105 630-5v87H0z" fill="#fff" opacity=".025"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="68" y="66" width="222" height="32" rx="16" fill="#fff" fill-opacity=".07" stroke="#c5a5ff" stroke-opacity=".38"/>
+    <circle cx="87" cy="82" r="4" fill="#a5efca"/>
+    <text x="101" y="87" fill="#e1d8ff" font-size="12" font-weight="700" letter-spacing="1.3">ANDROID · LIVE-APP</text>
+    <text x="65" y="166" fill="#fff" font-size="57" font-weight="750" letter-spacing="-2.4">AniWorld</text>
+    <text x="68" y="211" fill="#d2c4ff" font-size="27" font-weight="650">Deine Anime-Mediathek.</text>
+    <text x="68" y="250" fill="#c1c8d4" font-size="17">Entdecken, sammeln und organisieren –</text>
+    <text x="68" y="276" fill="#c1c8d4" font-size="17">in einer modernen, persönlichen Oberfläche.</text>
+    <rect x="68" y="314" width="217" height="49" rx="11" fill="url(#accent)"/>
+    <text x="176" y="344" fill="#181329" text-anchor="middle" font-size="15" font-weight="750">AKTUELLE LIVE-APP</text>
+    <text x="68" y="400" fill="#b9c1cf" font-size="14">Persönliche Listen</text>
+    <text x="68" y="424" fill="#fff" font-size="21" font-weight="700">Alles an einem Ort.</text>
+    <text x="68" y="470" fill="#adb6c5" font-size="12">Mockup zur Veranschaulichung – keine Original-Screenshots.</text>
+    <g filter="url(#shadow)">
+      <rect x="722" y="72" width="411" height="454" rx="36" fill="#080a10" stroke="#778191" stroke-width="2"/>
+      <rect x="735" y="86" width="385" height="426" rx="26" fill="#111722"/>
+    </g>
+    <g clip-path="url(#deviceScreen)">
+      <rect x="735" y="86" width="385" height="426" fill="#111722"/>
+      <rect x="735" y="86" width="385" height="53" fill="#171d29"/>
+      <circle cx="761" cy="112" r="14" fill="url(#accent)"/>
+      <path d="M755 113l6-9 7 9-7 7z" fill="#fff"/>
+      <text x="784" y="117" fill="#f3f5f8" font-size="16" font-weight="700">AniWorld</text>
+      <rect x="1008" y="99" width="91" height="27" rx="13" fill="#25233a"/>
+      <circle cx="1025" cy="112" r="7" fill="#c4a5ff"/>
+      <text x="1038" y="116" fill="#e5ddff" font-size="9" font-weight="650">MEINE LISTE</text>
+      <text x="756" y="166" fill="#f4f3f8" font-size="19" font-weight="700">Entdecken</text>
+      <text x="756" y="184" fill="#a6b0bf" font-size="10">Ausgewählt für deine Mediathek</text>
+      <rect x="756" y="200" width="344" height="115" rx="13" fill="#1c2433"/>
+      <rect x="756" y="200" width="344" height="115" rx="13" fill="url(#cover2)" opacity=".84"/>
+      <circle cx="1031" cy="223" r="54" fill="#d9e8ff" opacity=".12"/>
+      <path d="M981 289l50-67 56 67z" fill="#e4ddff" opacity=".25"/>
+      <rect x="772" y="214" width="70" height="19" rx="9" fill="#18152a" fill-opacity=".72"/>
+      <text x="807" y="227" fill="#e5dcff" text-anchor="middle" font-size="8" font-weight="700">EMPFEHLUNG</text>
+      <text x="773" y="279" fill="#fff" font-size="18" font-weight="700">Deine nächste Entdeckung</text>
+      <text x="773" y="297" fill="#e3e7ed" font-size="10">Neue Titel, passend zu deinen Favoriten</text>
+      <text x="756" y="342" fill="#f0f2f6" font-size="13" font-weight="700">Beliebt in deiner Mediathek</text>
+      <g>
+        <rect x="756" y="354" width="77" height="89" rx="8" fill="url(#cover1)"/>
+        <circle cx="808" cy="373" r="21" fill="#ffe1f5" opacity=".16"/>
+        <path d="M763 431l24-42 26 42z" fill="#f6dbff" opacity=".28"/>
+        <rect x="841" y="354" width="77" height="89" rx="8" fill="url(#cover3)"/>
+        <circle cx="887" cy="378" r="23" fill="#ffe6aa" opacity=".17"/>
+        <path d="M845 431l29-48 32 48z" fill="#ffe5c7" opacity=".26"/>
+        <rect x="926" y="354" width="77" height="89" rx="8" fill="url(#cover4)"/>
+        <circle cx="976" cy="376" r="24" fill="#deffce" opacity=".15"/>
+        <path d="M931 431l28-47 34 47z" fill="#e0ffd8" opacity=".24"/>
+        <rect x="1011" y="354" width="77" height="89" rx="8" fill="url(#cover2)"/>
+        <circle cx="1061" cy="375" r="23" fill="#d1fbff" opacity=".17"/>
+        <path d="M1016 431l27-45 35 45z" fill="#d7f8ff" opacity=".23"/>
+      </g>
+      <text x="756" y="462" fill="#aeb8c7" font-size="9">FAVORITEN</text>
+      <text x="841" y="462" fill="#aeb8c7" font-size="9">NEU ENTDECKT</text>
+      <text x="926" y="462" fill="#aeb8c7" font-size="9">SAMMLUNGEN</text>
+      <text x="1011" y="462" fill="#aeb8c7" font-size="9">PROFIL</text>
+      <rect x="756" y="477" width="344" height="1" fill="#fff" opacity=".12"/>
+      <text x="756" y="496" fill="#c9bbff" font-size="10">Deine Auswahl. Dein Bereich.</text>
+    </g>
+    <text x="927" y="557" fill="#c7bbf0" text-anchor="middle" font-size="12" font-weight="650" letter-spacing=".7">ENTDECKEN · MERKLISTE · SAMMLUNGEN</text>
+  </g>
+</svg>
