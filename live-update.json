@@ -1,7 +1,7 @@
 {
-  "versionCode": 224,
-  "versionName": "2.1.14",
-  "releaseNotes": "Watchparty-Einladungen erkennen Merklisteinträge mit Serien-, Staffel- oder Episoden-URLs jetzt zuverlässig.",
-  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.14/aniworld-design.apk",
-  "sha256": "B25073790DCEBB8015E3C72A4BAE97FFAE1A2D4843F1E6C59511DF5698BB5675"
+  "versionCode": 225,
+  "versionName": "2.1.15",
+  "releaseNotes": "Aufgrund von Änderungen im System werden angemeldete Konten mit diesem Update einmalig abgemeldet. Bitte melde dich erneut an.",
+  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.15/aniworld-design.apk",
+  "sha256": "698341689EEC78B16C4741189DD559FC0DE9142E4F30A0656D51FB1D38E3A885"
 }
