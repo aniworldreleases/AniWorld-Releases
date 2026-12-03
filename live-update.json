@@ -1,7 +1,7 @@
 {
-  "versionCode": 226,
-  "versionName": "2.1.16",
-  "releaseNotes": "Watchparty-Updates seit AniWorld Live 2.1.15:\n\n• Watchpartys starten und beitreten mit Lobbyname, Username, Code und optionalem Passwort. Im Lobbybrowser findest du öffentliche Räume über Anime, Host, Namen oder Code.\n• Host und Teilnehmende sehen Lobby, Bereitschaft und Chat. Der Host wählt Anime und Folge, startet den synchronen Countdown und kann die Folge für alle wechseln.\n• Vorherige und nächste Folge starten für alle direkt im Player. Während des Wechsels bleibt die App im Stream-Startbildschirm, statt auf eine Anime-Detailseite zu wechseln.\n• Chat, Systemmeldungen und Reaktionen werden während der Wiedergabe dezent eingeblendet. Auch deine eigenen Chatnachrichten erscheinen kurz im Player.\n• Nach Unterbrechungen kann die laufende Party wieder geöffnet werden; Minimieren hält die Verbindung im Hintergrund aktiv.",
-  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.16/aniworld-design.apk",
-  "sha256": "559063D7DB5FBCA83466BE5CB0B1367F93FD7E524CF4E98F2A4871A200EFB9EF"
+  "versionCode": 227,
+  "versionName": "2.1.17",
+  "releaseNotes": "Aufgrund eines tiefgreifenden Updates wirst du einmalig abgemeldet. Bitte melde dich nach dem Update erneut an. Zusätzlich: aktuelle AniWorld-Links und Cloudflare-Bestätigungen werden unterstützt; Merkliste-Cover, Watchparty, Staffel-Downloads und „Weitersehen“ wurden für die neue Website angepasst.",
+  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.17/aniworld-design.apk",
+  "sha256": "16EFC1C9D6C58C54E4F2FD3592CB364EE837DD3B35CD91CA42353F141DE9B30B"
 }
