@@ -1,7 +1,7 @@
 {
-  "versionCode": 227,
-  "versionName": "2.1.17",
-  "releaseNotes": "Aufgrund eines tiefgreifenden Updates wirst du einmalig abgemeldet. Bitte melde dich nach dem Update erneut an. Zusätzlich: aktuelle AniWorld-Links und Cloudflare-Bestätigungen werden unterstützt; Merkliste-Cover, Watchparty, Staffel-Downloads und „Weitersehen“ wurden für die neue Website angepasst.",
-  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.17/aniworld-design.apk",
-  "sha256": "16EFC1C9D6C58C54E4F2FD3592CB364EE837DD3B35CD91CA42353F141DE9B30B"
+  "versionCode": 228,
+  "versionName": "2.1.18",
+  "releaseNotes": "Offline-Kino verbessert: Serien lassen sich übersichtlich verwalten und Folgen direkt im Player wechseln. Der Entdecken-Kalender zeigt die aktuellen Veröffentlichungen samt Sprachfassungen; die Genre-Auswahl und Seriencover wurden an die aktuelle AniWorld-Website angepasst.",
+  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.18/aniworld-design.apk",
+  "sha256": "A19CA3F2C44CD1266F368A6D2CAC740C5722B45120E59BB084FD7DD535649416"
 }
