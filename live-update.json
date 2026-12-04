@@ -1,7 +1,7 @@
 {
-  "versionCode": 228,
-  "versionName": "2.1.18",
-  "releaseNotes": "Offline-Kino verbessert: Serien lassen sich übersichtlich verwalten und Folgen direkt im Player wechseln. Der Entdecken-Kalender zeigt die aktuellen Veröffentlichungen samt Sprachfassungen; die Genre-Auswahl und Seriencover wurden an die aktuelle AniWorld-Website angepasst.",
-  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.18/aniworld-design.apk",
-  "sha256": "A19CA3F2C44CD1266F368A6D2CAC740C5722B45120E59BB084FD7DD535649416"
+    "versionCode": 229,
+    "versionName": "2.1.19",
+    "releaseNotes": "Entdecken im neuen Mediathek-Design: Anime-News mit hervorgehobenem Beitrag und übersichtlichen Folgeartikeln, dazu abwechslungsreiche Anime-Karten und eine verbesserte Suche. Offline-Kino mit Startseiten-Toolbar inklusive Benachrichtigungsanzeige, die nur bei neuen Hinweisen erscheint. Einstellungen und App-Speicherübersicht überarbeitet. Serien lassen sich direkt auf der Detailseite aus der Merkliste entfernen; Fehlerberichte können optional den letzten Crashbericht enthalten.",
+    "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.19/aniworld-design.apk",
+    "sha256": "B30836C71CAB647E1076570A088AE336CA19C63B59E11D7C0BB8882961CBA110"
 }
