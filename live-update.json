@@ -1,7 +1,7 @@
 {
-    "versionCode": 229,
-    "versionName": "2.1.19",
-    "releaseNotes": "Entdecken im neuen Mediathek-Design: Anime-News mit hervorgehobenem Beitrag und übersichtlichen Folgeartikeln, dazu abwechslungsreiche Anime-Karten und eine verbesserte Suche. Offline-Kino mit Startseiten-Toolbar inklusive Benachrichtigungsanzeige, die nur bei neuen Hinweisen erscheint. Einstellungen und App-Speicherübersicht überarbeitet. Serien lassen sich direkt auf der Detailseite aus der Merkliste entfernen; Fehlerberichte können optional den letzten Crashbericht enthalten.",
-    "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.19/aniworld-design.apk",
-    "sha256": "B30836C71CAB647E1076570A088AE336CA19C63B59E11D7C0BB8882961CBA110"
+  "versionCode": 230,
+  "versionName": "2.1.20",
+  "releaseNotes": "Verbesserte Cast-Optimierung für die Übertragung auf den Fernseher. Tablet-/Google-TV-Optimierungen. Anpassungen der Merkliste. Kleine UI-Optimierungen. Fehlerbehebungen.",
+  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.20/aniworld-design.apk",
+  "sha256": "4161D19C2594A5B60B2F1B8859EF5F5FC928D04B73DB55DD861F3D16EA1D485C"
 }
