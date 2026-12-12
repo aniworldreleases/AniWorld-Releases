@@ -1,7 +1,7 @@
 {
-    "versionCode": 232,
-    "versionName": "2.1.22",
-    "releaseNotes": "Hotfix für einen stockenden Startvideo-Übergang und verzögerte Navigation. Die Startseite wird während der Videovorbereitung aufgebaut, Tabwechsel erfolgen ohne unnötige Übergangsanimationen und Cover-Prüfungen beim Scrollen werden gebündelt.",
-    "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.22/aniworld-design.apk",
-    "sha256": "85DBE8876ED5D99845652D4256A956A10BC48BB4C8CD24E151771F15BE64D6D1"
+  "versionCode": 233,
+  "versionName": "2.1.23",
+  "releaseNotes": "Hotfix für die monatliche Event-Rotation: Der Themen-Marathon ist jeweils vom 1. bis 3., das Studio-Special vom 10. bis 12. aktiv. Pro Monat folgt genau eine neue Variante aus der Zehner-Reihenfolge; nach zehn Monaten beginnt der Zyklus erneut. Außerhalb dieser Zeitfenster sind die automatischen Events deaktiviert. Außerdem funktionieren manuelles Aktivieren und Deaktivieren der Events im Moderationsmenü wieder zuverlässig.",
+  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.23/aniworld-design.apk",
+  "sha256": "060B18596017B022D23B484DCB7BCF88F682FA10DC4BD33FAB88401761E8CD51"
 }
