@@ -1,7 +1,7 @@
 {
-  "versionCode": 233,
-  "versionName": "2.1.23",
-  "releaseNotes": "Hotfix für die monatliche Event-Rotation: Der Themen-Marathon ist jeweils vom 1. bis 3., das Studio-Special vom 10. bis 12. aktiv. Pro Monat folgt genau eine neue Variante aus der Zehner-Reihenfolge; nach zehn Monaten beginnt der Zyklus erneut. Außerhalb dieser Zeitfenster sind die automatischen Events deaktiviert. Außerdem funktionieren manuelles Aktivieren und Deaktivieren der Events im Moderationsmenü wieder zuverlässig.",
-  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.23/aniworld-design.apk",
-  "sha256": "060B18596017B022D23B484DCB7BCF88F682FA10DC4BD33FAB88401761E8CD51"
+    "versionCode": 234,
+    "versionName": "2.1.24",
+    "releaseNotes": "## Neu: Discord Rich Presence\n- Discord zeigt das AniWorld-App-Icon und \u201eAniWorld \u2022 APP\u201c an.\n- Der aktuelle Bereich oder beim Streamen Anime, Staffel und Folge werden ohne doppelte Serienbezeichnung dargestellt; w\u00e4hrend der Wiedergabe wird der Fortschritt angezeigt.\n- \u201eAPP Downloaden\u201c verlinkt direkt auf den Download der Android-App.\n\n## Schneller entdecken und offline verf\u00fcgbar\n- Das Genre-Men\u00fc nutzt den geb\u00fcndelten Katalog und baut seine Zuordnungen in einem gemeinsamen Durchlauf auf.\n- Der saisonale Eventkatalog sowie AniWorld-Katalog- und Navigationscover sind in der App enthalten und stehen dadurch schneller und offline bereit.\n- Gro\u00dfe Bilder die w\u00e4hrend der App-Nutzung geladen werden, bleiben dauerhaft im App-Speicher erhalten und werden nicht wie tempor\u00e4re Cache-Dateien automatisch entfernt.\n\n## Hinweis zur App-Gr\u00f6\u00dfe\n- Durch die integrierten Cover ist die APK deutlich gr\u00f6\u00dfer: rund 188 MB statt zuvor rund 14 MB. Daf\u00fcr sind die geb\u00fcndelten Cover ohne zus\u00e4tzlichen Download verf\u00fcgbar.",
+    "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.24/aniworld-design.apk",
+    "sha256": "805548BB19FE27511B32568A6294849B672191688F2BAE19469A855ED9BF256C"
 }
