@@ -1,7 +1,7 @@
 {
-    "versionCode": 231,
-    "versionName": "2.1.21",
-    "releaseNotes": "Großes Update mit überarbeiteten Startseiten-Events, automatischer Themen- und Studio-Rotation, Event-Dekorationen, erweiterten Entdecken- und Detailansichten sowie Verbesserungen an Player, Kurzlinks, Animeverschiebungs-Hinweisen und Community-Funktionen.",
-    "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.21/aniworld-design.apk",
-    "sha256": "85088EDF569D1A3F69D69EF9A09F5CB2BCC95FF40CFAC80951C4085C71B01B5C"
+    "versionCode": 232,
+    "versionName": "2.1.22",
+    "releaseNotes": "Hotfix für einen stockenden Startvideo-Übergang und verzögerte Navigation. Die Startseite wird während der Videovorbereitung aufgebaut, Tabwechsel erfolgen ohne unnötige Übergangsanimationen und Cover-Prüfungen beim Scrollen werden gebündelt.",
+    "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.22/aniworld-design.apk",
+    "sha256": "85DBE8876ED5D99845652D4256A956A10BC48BB4C8CD24E151771F15BE64D6D1"
 }
