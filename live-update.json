@@ -1,7 +1,7 @@
 {
-  "versionCode": 230,
-  "versionName": "2.1.20",
-  "releaseNotes": "Verbesserte Cast-Optimierung für die Übertragung auf den Fernseher. Tablet-/Google-TV-Optimierungen. Anpassungen der Merkliste. Kleine UI-Optimierungen. Fehlerbehebungen.",
-  "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.20/aniworld-design.apk",
-  "sha256": "4161D19C2594A5B60B2F1B8859EF5F5FC928D04B73DB55DD861F3D16EA1D485C"
+    "versionCode": 231,
+    "versionName": "2.1.21",
+    "releaseNotes": "Großes Update mit überarbeiteten Startseiten-Events, automatischer Themen- und Studio-Rotation, Event-Dekorationen, erweiterten Entdecken- und Detailansichten sowie Verbesserungen an Player, Kurzlinks, Animeverschiebungs-Hinweisen und Community-Funktionen.",
+    "apkUrl": "https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.21/aniworld-design.apk",
+    "sha256": "85088EDF569D1A3F69D69EF9A09F5CB2BCC95FF40CFAC80951C4085C71B01B5C"
 }
