@@ -1,46 +1,63 @@
 <div align="center">
 
-![AniWorld für Android – persönliche Mediathek und Sammlungen](./aniworld-library-overview.svg)
+# AniWorld
 
-### Deine persönliche Anime-Mediathek für Android
+### Deine Anime-Mediathek für Android und Windows
 
-Eine moderne, klar strukturierte Oberfläche im Stil aktueller Streaming-Mediatheken.
+Anime entdecken, deine Sammlung organisieren und auf unterstützten Geräten weiterschauen – in einem vertrauten dunklen Design mit blauen Akzenten.
 
-[**Aktuelle Live-App herunterladen**](https://github.com/aniworldreleases/AniWorld-Releases/releases/latest/download/aniworld-design.apk) · [Live-Releases](https://github.com/aniworldreleases/AniWorld-Releases/releases)
-
-**Offizielle Live-App** · Android · Version 2.1.15
+[**Android Live 2.1.27 herunterladen**](https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v2.1.27/aniworld-design.apk) · [**Windows Edition 1.0.1 herunterladen**](https://github.com/aniworldreleases/AniWorld-Releases/releases/download/v1.0.1/AniWorldWindows-Setup-1.0.1-x64.exe) · [Alle Releases](https://github.com/aniworldreleases/AniWorld-Releases/releases)
 
 </div>
 
-> Die App-Ansichten im Banner sind eigens erstellte Illustrationen und dienen als Produkt-Mockup.
+> Die Projektbilder sind Illustrationen der App-Oberfläche.
 
-## Eine Mediathek, die zu dir passt
+## Zwei Editionen – eine AniWorld-Mediathek
 
-AniWorld bringt das vertraute Katalogprinzip moderner Streaming-Plattformen auf Android: visuelle Titelkarten, übersichtliche Kategorien und ein persönlicher Bereich für deine Favoriten. Entdecke neue Titel und organisiere deine Auswahl in einer aufgeräumten, nativen App-Oberfläche.
+| Android | Windows |
+| --- | --- |
+| Für Smartphone, Tablet und Google TV gestaltet – mit nativer Navigation, großen Titelkarten und Fernbedienungs-Fokus. | Eigenständige Windows-App mit nativen Ansichten, Tastatur- und Mausbedienung sowie einem Installer für Windows x64. |
 
-| Entdecken | Deine Mediathek | Persönlicher Bereich |
-| --- | --- | --- |
-| Kuratierte Bereiche und Titelkarten machen neue Inhalte leicht auffindbar. | Merkliste, Favoriten und eigene Sammlungen an einem Ort. | Profil, Freundschaften und optionale Kontosynchronisierung. |
+### Android Live
 
-## Für den Alltag gemacht
+- Startseite, Katalog, Suche und Serien-Details mit Staffeln, Folgen und Metadaten.
+- Merkliste, Archiv, Sammlungen und „Weitersehen“ mit gespeichertem Wiedergabefortschritt.
+- Integrierter Player, Folgenwechsel, Untertitel, Offline-Downloads und Wiedergabe gespeicherter Videos.
+- Profile, Freundschaften, Chat, Benachrichtigungen und gemeinsame Watchpartys.
+- Anime-Tamagotchi mit Pflegeaktionen, täglichen Minispielen und freischaltbaren Skins.
+- Angepasste Ansichten für Tablets und Google TV.
 
-- **Übersicht statt Unordnung:** klare Navigation und strukturierte Bereiche.
-- **Deine Auswahl bleibt bei dir:** Titel speichern, gruppieren und später wiederfinden.
-- **Vertraute App-Bedienung:** native Menüs, Dialoge und Android-Integration.
-- **Community-Funktionen:** Profile, Freundesliste und gemeinsame Interessen.
-- **Weniger Ablenkung:** integrierter Schutz vor bekannten Werbe- und Popup-Aufrufen.
-- **Live-Updates:** stabile Versionen und Änderungsübersichten direkt im Release-Bereich.
+### Windows Edition
 
-## AniWorld Live installieren
+- Native Startseite, Katalog, Suche, Serien-Details, Merkliste und Archiv.
+- Integrierter Player mit Folgenwechsel, Vollbild, Untertiteln, Fortschritt und lokalen Offline-Videos.
+- Konto, öffentliche Profile, Freundschaften, Chat, Benachrichtigungen und synchronisierte Watchpartys.
+- Automatische Prüfung auf Windows-Updates mit sichtbarem Changelog. Der Download wird vorab per SHA-256 geprüft; Installation erfolgt nach Bestätigung.
 
-1. [Lade die aktuelle Live-APK herunter](https://github.com/aniworldreleases/AniWorld-Releases/releases/latest/download/aniworld-design.apk).
-2. Öffne die heruntergeladene APK auf deinem Android-Gerät.
-3. Bestätige die Installation im Android-Systemdialog. Falls nötig, erlaube deinem Browser vorübergehend Installationen aus dieser Quelle.
+## Aktuelle Versionen
 
-Bei einem Update ersetzt Android die vorhandene App, wenn sie mit demselben Signaturschlüssel installiert wurde.
+### Android Live 2.1.27
+
+- Opening- und Outro-Zeitfenster lassen sich zur Moderation einreichen und im pausierten Player prüfen.
+- Das Anime-Tamagotchi erhält Pflegeaktionen, Minispiele und animierte Skins.
+- Folgen werden für Wiedergabe, Downloads und Watchpartys zuverlässiger im Hintergrund vorbereitet.
+- Feedback-Anhänge sowie Darstellungen auf Tablets und Google TV wurden verbessert.
+
+[Android 2.1.27 herunterladen](https://github.com/aniworldreleases/AniWorld-Releases/releases/tag/v2.1.27)
+
+### Windows Edition 1.0.1
+
+- Erste veröffentlichte Windows-x64-Edition mit nativen Ansichten und integriertem Player.
+- Updateprüfung mit Changelog, Downloadfortschritt und Integritätsprüfung.
+
+[Windows 1.0.1 herunterladen](https://github.com/aniworldreleases/AniWorld-Releases/releases/tag/v1.0.1)
+
+## Installation
+
+**Android:** APK herunterladen, öffnen und die Installation im Android-Systemdialog bestätigen. Bei Updates muss die APK mit demselben Signaturschlüssel wie die installierte App signiert sein.
+
+**Windows:** Setup herunterladen und starten. Für Updates zeigt die App verfügbare Version und Changelog an; Download und Installation beginnen erst nach deiner Bestätigung.
 
 ## Releases
 
-Hier findest du ausschließlich stabile **Live-Versionen**: [neueste Live-Version herunterladen](https://github.com/aniworldreleases/AniWorld-Releases/releases/latest) · [alle Live-Releases](https://github.com/aniworldreleases/AniWorld-Releases/releases).
-
-Testversionen werden getrennt im [AniWorld-Dev-Repository](https://github.com/aniworldreleases/aniworld-dev/releases) veröffentlicht. Dieses Repository stellt APK-Release-Artefakte und Projektinformationen bereit; der App-Quellcode wird hier nicht veröffentlicht.
+Dieses Repository stellt stabile Live-Releases für Android und Windows bereit. Testversionen werden getrennt im [AniWorld-Dev-Repository](https://github.com/aniworldreleases/aniworld-dev/releases) veröffentlicht. Der App-Quellcode wird hier nicht veröffentlicht.
