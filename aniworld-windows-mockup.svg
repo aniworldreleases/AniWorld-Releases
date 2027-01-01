@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">AniWorld Windows – Designvorschau</title>
+  <desc id="desc">Illustrative desktop mockup of the AniWorld Windows app with dark blue interface, anime highlights, navigation and continue-watching cards.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#111725"/>
+      <stop offset="1" stop-color="#090b12"/>
+    </linearGradient>
+    <linearGradient id="hero" x2="1" y2="1">
+      <stop stop-color="#274b88"/>
+      <stop offset=".48" stop-color="#342e69"/>
+      <stop offset="1" stop-color="#151a2b"/>
+    </linearGradient>
+    <linearGradient id="fade" x2="1">
+      <stop stop-color="#101522" stop-opacity=".04"/>
+      <stop offset=".45" stop-color="#101522" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#101522"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="1">
+      <stop stop-color="#6c8fff"/>
+      <stop offset="1" stop-color="#4f7cff"/>
+    </linearGradient>
+    <linearGradient id="cover1" x2=".8" y2="1">
+      <stop stop-color="#da9c62"/>
+      <stop offset=".55" stop-color="#b74460"/>
+      <stop offset="1" stop-color="#40284f"/>
+    </linearGradient>
+    <linearGradient id="cover2" x2="1" y2="1">
+      <stop stop-color="#76c0d0"/>
+      <stop offset=".5" stop-color="#4b72ae"/>
+      <stop offset="1" stop-color="#283253"/>
+    </linearGradient>
+    <linearGradient id="cover3" x2="1" y2="1">
+      <stop stop-color="#dfbb6b"/>
+      <stop offset=".55" stop-color="#a96c45"/>
+      <stop offset="1" stop-color="#463548"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="25" flood-color="#000" flood-opacity=".38"/>
+    </filter>
+    <clipPath id="screen">
+      <rect x="28" y="28" width="1384" height="844" rx="20"/>
+    </clipPath>
+  </defs>
+  <rect width="1440" height="900" rx="28" fill="#06080d"/>
+  <g filter="url(#shadow)">
+    <rect x="18" y="18" width="1404" height="864" rx="28" fill="#090b12" stroke="#39445b" stroke-width="2"/>
+    <g clip-path="url(#screen)">
+      <rect x="28" y="28" width="1384" height="844" fill="url(#bg)"/>
+      <rect x="28" y="28" width="1384" height="58" fill="#0d1019"/>
+      <path d="M28 85.5h1384" stroke="#2b3447"/>
+      <rect x="48" y="40" width="33" height="33" rx="10" fill="url(#accent)"/>
+      <path d="M57 64l7.5-19L72 64h-4l-3.5-9-3.6 9z" fill="#fff"/>
+      <text x="91" y="62" fill="#f3f5fb" font-family="Segoe UI,Arial" font-size="17" font-weight="700">AniWorld</text>
+      <rect x="206" y="39" width="96" height="36" rx="9" fill="#223766" stroke="#5279dd"/>
+      <text x="254" y="62" text-anchor="middle" fill="#fff" font-family="Segoe UI,Arial" font-size="13" font-weight="600">⌂  Startseite</text>
+      <text x="325" y="62" fill="#aab4ca" font-family="Segoe UI,Arial" font-size="13">Genres</text>
+      <text x="399" y="62" fill="#aab4ca" font-family="Segoe UI,Arial" font-size="13">Merkliste</text>
+      <text x="487" y="62" fill="#aab4ca" font-family="Segoe UI,Arial" font-size="13">Offline</text>
+      <rect x="894" y="40" width="300" height="34" rx="9" fill="#171d2a" stroke="#30394d"/>
+      <text x="911" y="62" fill="#7e8ba6" font-family="Segoe UI,Arial" font-size="12">⌕  Anime suchen ...</text>
+      <circle cx="1231" cy="57" r="15" fill="#1b2435"/>
+      <text x="1231" y="62" text-anchor="middle" fill="#bcc9e5" font-family="Segoe UI,Arial" font-size="13">◉</text>
+      <circle cx="1274" cy="57" r="15" fill="#1b2435"/>
+      <text x="1274" y="62" text-anchor="middle" fill="#bcc9e5" font-family="Segoe UI,Arial" font-size="13">♧</text>
+      <circle cx="1317" cy="57" r="15" fill="#293d70" stroke="#4f7cff"/>
+      <text x="1317" y="62" text-anchor="middle" fill="#fff" font-family="Segoe UI,Arial" font-size="12" font-weight="700">A</text>
+      <text x="1363" y="62" fill="#aab4ca" font-family="Segoe UI,Arial" font-size="13">⚙</text>
+
+      <g transform="translate(95 113)">
+        <rect width="1250" height="375" rx="24" fill="url(#hero)" stroke="#384363"/>
+        <circle cx="1030" cy="112" r="143" fill="#99c6ff" opacity=".11"/>
+        <circle cx="1061" cy="118" r="95" fill="#f5c5ce" opacity=".18"/>
+        <path d="M774 0h476v375H705c87-71 126-180 69-375z" fill="#121a2a" opacity=".28"/>
+        <path d="M0 278c167-80 290-98 438-66 128 27 206 15 322-45v321H0z" fill="#1a2440" opacity=".62"/>
+        <g transform="translate(880 54)">
+          <path d="M55 175c-52-16-69-87-35-130 19-24 47-33 75-24 35-24 88-8 101 32 20 57-10 118-63 126z" fill="#182033"/>
+          <path d="M70 52c24-30 70-30 94-2 17 20 17 57 4 79-19 32-64 39-92 13-27-25-30-63-6-90z" fill="#f3cdbf"/>
+          <path d="M61 70c2-56 77-75 114-36 13 14 18 32 14 52-14-19-26-27-44-31-23 23-53 28-83 22z" fill="#283657"/>
+          <path d="M71 103c9-7 22-7 31 0M115 103c9-7 21-7 30 0" fill="none" stroke="#27334b" stroke-width="5" stroke-linecap="round"/>
+          <path d="M91 130c10 9 23 9 34 0" fill="none" stroke="#b96974" stroke-width="4" stroke-linecap="round"/>
+          <path d="M50 198c9-53 39-73 77-73 37 0 71 24 81 73l27 112H23z" fill="#4d74c2"/>
+          <path d="M99 130l26 34 26-34" fill="#f4f6fb"/>
+        </g>
+        <rect x="42" y="35" width="94" height="27" rx="13" fill="#18294e" stroke="#506cb6"/>
+        <text x="89" y="53" text-anchor="middle" fill="#c6d6ff" font-family="Segoe UI,Arial" font-size="11" font-weight="700">✦  HIGHLIGHT</text>
+        <text x="53" y="151" fill="#fff" font-family="Segoe UI,Arial" font-size="38" font-weight="700">Dein nächstes</text>
+        <text x="53" y="197" fill="#fff" font-family="Segoe UI,Arial" font-size="38" font-weight="700">Anime-Abenteuer</text>
+        <text x="55" y="232" fill="#c8d3e8" font-family="Segoe UI,Arial" font-size="15">Entdecke neue Welten und setze deine Reise fort.</text>
+        <rect x="54" y="258" width="132" height="41" rx="10" fill="url(#accent)"/>
+        <text x="120" y="284" text-anchor="middle" fill="#fff" font-family="Segoe UI,Arial" font-size="14" font-weight="700">▶  Jetzt ansehen</text>
+        <rect x="197" y="258" width="110" height="41" rx="10" fill="#ffffff0c" stroke="#ffffff48"/>
+        <text x="252" y="284" text-anchor="middle" fill="#f0f3fa" font-family="Segoe UI,Arial" font-size="13">＋  Merken</text>
+        <g fill="#8190b1">
+          <circle cx="1150" cy="337" r="4"/><circle cx="1164" cy="337" r="4"/><circle cx="1178" cy="337" r="4"/>
+        </g>
+        <circle cx="1192" cy="337" r="4" fill="#81a1ff"/>
+      </g>
+
+      <g font-family="Segoe UI,Arial">
+        <text x="98" y="538" fill="#f4f6fb" font-size="20" font-weight="700">Weitersehen</text>
+        <text x="1328" y="538" text-anchor="end" fill="#93adf7" font-size="12">Alle anzeigen  ›</text>
+        <g transform="translate(96 554)">
+          <g>
+            <rect width="395" height="115" rx="14" fill="#151a26" stroke="#30394d"/>
+            <rect x="12" y="11" width="92" height="92" rx="9" fill="url(#cover1)"/>
+            <circle cx="58" cy="42" r="18" fill="#f5d4bd" opacity=".9"/>
+            <path d="M37 45q20-38 44-5l-8-22-29 1z" fill="#342741"/>
+            <path d="M28 96q28-37 60 0" fill="#e69a72"/>
+            <text x="120" y="37" fill="#f4f6fb" font-size="14" font-weight="600">Sternenpfad</text>
+            <text x="120" y="59" fill="#9ca5ba" font-size="11">Staffel 2 · Folge 08</text>
+            <rect x="120" y="75" width="250" height="5" rx="3" fill="#30394d"/>
+            <rect x="120" y="75" width="142" height="5" rx="3" fill="#6288ff"/>
+            <text x="120" y="96" fill="#8894ad" font-size="10">12:42 verbleibend</text>
+          </g>
+          <g transform="translate(410)">
+            <rect width="395" height="115" rx="14" fill="#151a26" stroke="#30394d"/>
+            <rect x="12" y="11" width="92" height="92" rx="9" fill="url(#cover2)"/>
+            <circle cx="58" cy="42" r="18" fill="#f4d0b9"/>
+            <path d="M35 42q19-39 49-9l-7-21-35 5z" fill="#29253c"/>
+            <path d="M26 96q31-38 66 0" fill="#4d7da2"/>
+            <text x="120" y="37" fill="#f4f6fb" font-size="14" font-weight="600">Himmelblau</text>
+            <text x="120" y="59" fill="#9ca5ba" font-size="11">Staffel 1 · Folge 04</text>
+            <rect x="120" y="75" width="250" height="5" rx="3" fill="#30394d"/>
+            <rect x="120" y="75" width="91" height="5" rx="3" fill="#6288ff"/>
+            <text x="120" y="96" fill="#8894ad" font-size="10">18:05 verbleibend</text>
+          </g>
+          <g transform="translate(820)">
+            <rect width="395" height="115" rx="14" fill="#151a26" stroke="#30394d"/>
+            <rect x="12" y="11" width="92" height="92" rx="9" fill="url(#cover3)"/>
+            <circle cx="58" cy="42" r="18" fill="#f3d9c0"/>
+            <path d="M35 44q13-34 47-9l-11-20-32 8z" fill="#453542"/>
+            <path d="M26 96q30-40 66 0" fill="#c27f59"/>
+            <text x="120" y="37" fill="#f4f6fb" font-size="14" font-weight="600">Mondlicht-Chronik</text>
+            <text x="120" y="59" fill="#9ca5ba" font-size="11">Staffel 3 · Folge 11</text>
+            <rect x="120" y="75" width="250" height="5" rx="3" fill="#30394d"/>
+            <rect x="120" y="75" width="196" height="5" rx="3" fill="#6288ff"/>
+            <text x="120" y="96" fill="#8894ad" font-size="10">06:18 verbleibend</text>
+          </g>
+        </g>
+        <text x="98" y="719" fill="#f4f6fb" font-size="20" font-weight="700">Beliebt bei AniWorld</text>
+        <text x="1328" y="719" text-anchor="end" fill="#93adf7" font-size="12">Zum Katalog  ›</text>
+      </g>
+      <g transform="translate(96 737)">
+        <g>
+          <rect width="224" height="110" rx="13" fill="url(#cover1)"/>
+          <circle cx="151" cy="37" r="22" fill="#f5d4bd"/>
+          <path d="M125 41q24-47 57-8l-8-28-39 5z" fill="#352740"/>
+          <text x="14" y="87" fill="#fff" font-family="Segoe UI,Arial" font-size="14" font-weight="700">Sternenpfad</text>
+        </g>
+        <g transform="translate(238)">
+          <rect width="224" height="110" rx="13" fill="url(#cover2)"/>
+          <circle cx="151" cy="37" r="22" fill="#f4d0b9"/>
+          <path d="M125 41q24-47 57-8l-8-28-39 5z" fill="#29253c"/>
+          <text x="14" y="87" fill="#fff" font-family="Segoe UI,Arial" font-size="14" font-weight="700">Himmelblau</text>
+        </g>
+        <g transform="translate(476)">
+          <rect width="224" height="110" rx="13" fill="url(#cover3)"/>
+          <circle cx="151" cy="37" r="22" fill="#f3d9c0"/>
+          <path d="M125 41q24-47 57-8l-8-28-39 5z" fill="#453542"/>
+          <text x="14" y="87" fill="#fff" font-family="Segoe UI,Arial" font-size="14" font-weight="700">Mondlicht-Chronik</text>
+        </g>
+        <g transform="translate(714)">
+          <rect width="224" height="110" rx="13" fill="#213b61"/>
+          <circle cx="154" cy="49" r="31" fill="#78a8d1" opacity=".6"/>
+          <path d="M121 71l31-46 40 56" fill="none" stroke="#d4e5ff" stroke-width="4" opacity=".8"/>
+          <text x="14" y="87" fill="#fff" font-family="Segoe UI,Arial" font-size="14" font-weight="700">Neue Welten</text>
+        </g>
+        <g transform="translate(952)">
+          <rect width="224" height="110" rx="13" fill="#362b5d"/>
+          <circle cx="160" cy="42" r="26" fill="#dbb7df" opacity=".7"/>
+          <path d="M118 74q45-47 87 0" fill="none" stroke="#ffe0f0" stroke-width="4"/>
+          <text x="14" y="87" fill="#fff" font-family="Segoe UI,Arial" font-size="14" font-weight="700">Anime entdecken</text>
+        </g>
+      </g>
+      <rect x="28" y="855" width="1384" height="17" fill="#0d1019"/>
+    </g>
+  </g>
+</svg>
