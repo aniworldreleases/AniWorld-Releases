@@ -10,7 +10,10 @@ Anime entdecken, deine Sammlung organisieren und auf unterstützten Geräten wei
 
 </div>
 
-> Die Projektbilder sind Illustrationen der App-Oberfläche.
+<div align="center">
+<img src="./aniworld-android-mockup.svg" alt="AniWorld Android App" width="48%">
+<img src="./aniworld-windows-mockup.svg" alt="AniWorld Windows Edition" width="48%">
+</div>
 
 ## Zwei Editionen – eine AniWorld-Mediathek
 
